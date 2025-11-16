@@ -92,15 +92,6 @@ const Courses = () => {
     },
 
     {
-      id: 10,
-      name: "Java Programming",
-      image: "/images/java.png",
-      desc: "Learn OOP, Java apps, and industry use-cases.",
-      rating: 4.5,
-      price: "₹799",
-      path: "/courses/java",
-    },
-    {
       id: 11,
       name: "Artificial Intelligence (AI)",
       image: "/images/ai.png",
