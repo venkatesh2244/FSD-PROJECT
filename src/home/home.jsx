@@ -272,7 +272,7 @@ const Home = () => {
         </h1>
 
         <p className="text-xl text-gray-600 max-w-2xl mx-auto mt-5">
-          Real-world projects • Beautiful UI • Presentation-level LMS Project
+          Master in-demand skills with expert-led courses • Track your progress • Learn at your own pace
         </p>
 
         <div className="flex justify-center gap-5 mt-10">

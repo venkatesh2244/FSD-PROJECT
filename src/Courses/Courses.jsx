@@ -52,7 +52,7 @@ const Courses = () => {
       desc: "Build powerful backend APIs using Node.js.",
       rating: 4.5,
       price: "₹1,049",
-      path: "/courses/backend",
+      path: "/backend",
     },
     {
       id: 6,
@@ -61,7 +61,7 @@ const Courses = () => {
       desc: "Full JavaScript from basics to advanced.",
       rating: 4.3,
       price: "₹799",
-      path: "/courses/javascript",
+      path: "/javascript",
     },
     {
       id: 7,

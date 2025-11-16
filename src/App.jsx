@@ -18,6 +18,13 @@ import NodeCourse from "./Enroll/NodeCourse.jsx";
 import UIUXCourse from "./Enroll/UIUXCourse.jsx";
 import Payment from "./Enroll/Payment.jsx";
 import CourseDetail from "./Enroll/CourseDetail.jsx";
+import JavaScript from "./Enroll/JavaScript.jsx";
+import Backend from "./Enroll/Backend.jsx";
+import AI from "./Enroll/Ai.jsx";
+import ML from "./Enroll/Ml.jsx";
+import TextToImageSaaS from "./Enroll/TextToImageSaaS.jsx";
+import ECommerce from "./Enroll/ECommerce.jsx";
+import BackgroundRemoval from "./Enroll/BackgroundRemoval.jsx";
 
 function App() {
   return (
@@ -43,6 +50,13 @@ function App() {
         <Route path="/uiux" element={<UIUXCourse />} />
         <Route path="/payment" element={<Payment />} />
         <Route path="/course/:courseId" element={<CourseDetail />} />
+        <Route path="/javascript" element={<JavaScript />} />
+        <Route path="/backend" element={<Backend />} />
+        <Route path="/courses/ai" element={<AI />} />
+        <Route path="/courses/ml" element={<ML />} />
+        <Route path="/courses/saas-text" element={<TextToImageSaaS />} />
+        <Route path="/courses/ecommerce" element={<ECommerce />} />
+        <Route path="/courses/bgremove" element={<BackgroundRemoval />} />
       </Routes>
     </AuthProvider>
   );

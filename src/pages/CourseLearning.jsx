@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { useNavigate, useParams, Link } from "react-router-dom";
+import { useNavigate, useParams } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 import Navbar from "../Courses/Navbar";
 
@@ -331,12 +331,18 @@ function CourseLearning() {
         <Navbar />
         <div className="pt-32 px-6 text-center">
           <h1 className="text-2xl font-bold text-gray-900 mb-4">Course Not Found</h1>
-          <Link
-            to="/enrolments"
-            className="inline-block px-6 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition"
+          <button
+            type="button"
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              // Direct navigation - most reliable method
+              window.location.href = "/enrolments";
+            }}
+            className="px-6 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition cursor-pointer"
           >
             Back to My Enrolments
-          </Link>
+          </button>
         </div>
       </div>
     );
@@ -349,15 +355,21 @@ function CourseLearning() {
       <div className="pt-28 px-6 md:px-20 pb-20">
         {/* Header with Back Button */}
         <div className="mb-8">
-          <Link
-            to="/enrolments"
-            className="mb-4 text-indigo-600 hover:text-indigo-800 flex items-center gap-2 font-semibold transition hover:underline"
+          <button
+            type="button"
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              // Direct navigation - most reliable method
+              window.location.href = "/enrolments";
+            }}
+            className="mb-4 text-indigo-600 hover:text-indigo-800 flex items-center gap-2 font-semibold transition hover:underline cursor-pointer"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
             Back to My Enrolments
-          </Link>
+          </button>
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-2">
             {courseData.name}
           </h1>
